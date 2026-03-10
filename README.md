@@ -6,7 +6,7 @@ To use these blocklists with Pi-hole, follow these steps:
 
 Go to the AdGuard admin interface.
 Navigate to "Filters" -> "DNS Blocklist."
-Add Blocklist and then click on Add Custom list Set the First box to a memorible name then add the link below to the second box.
+Add "Blocklist -> "Custom list" set the first box to a memorible name then add the link below to the second box.
 For PS4: https://raw.githubusercontent.com/Myrohz/PlayStation4_Blocklist/refs/heads/main/ps4_blocklist.txt
 Click "Save" to include the blocklist in your AdGuard configuration.
 Done.
